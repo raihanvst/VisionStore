@@ -79,7 +79,7 @@ body {
 }
 
 .success-btn {
-  width: 100%;
+  width: 100%;  
   padding: 14px;
   background: var(--color-dark);
   color: white;

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisionStore – Temukan Kacamata Sempurna Anda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- 1. Global styles dulu -->
+  <link rel="stylesheet" href="../shared/style.css" />
+  <!-- 2. Styles khusus homepage -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <span class="navbar__logo-icon">👓</span> VisionStore
+        </a>
+        <ul class="navbar__nav">
+          <li><a href="index.html" class="active">Beranda</a></li>
+          <li><a href="../ProfilePage/index.html">Profil Toko</a></li>
+        </ul>
+        <div class="navbar__icons">
+          <button class="navbar__icon-btn" aria-label="Cari">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.197 5.197a7.5 7.5 0 0 0 10.606 10.606Z"/></svg>
+          </button>
+          <a href="../LoginPage/index.html" class="navbar__icon-btn" aria-label="Profil">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/></svg>
+          </a>
+          <button class="navbar__icon-btn" id="nav-cart-btn" aria-label="Keranjang">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <div class="hero__badge">✨ Koleksi Terbaru 2026</div>
+          <h1 class="hero__title">Temukan Kacamata<br><span>Sempurna Anda</span></h1>
+          <p class="hero__desc">Koleksi kacamata premium dengan berbagai pilihan style, dari optical sampai sunglasses. Gratis ongkir untuk pembelian pertama!</p>
+          <div class="hero__cta">
+            <a href="#" class="btn btn--dark">Belanja Sekarang →</a>
+            <a href="#" class="btn btn--outline">Lihat Koleksi</a>
+          </div>
+          <div class="hero__stats">
+            <div><div class="hero__stat-value">500+</div><div class="hero__stat-label">Produk</div></div>
+            <div><div class="hero__stat-value">50K</div><div class="hero__stat-label">Pelanggan</div></div>
+            <div><div class="hero__stat-value">4.8 ⭐</div><div class="hero__stat-label">Rating</div></div>
+          </div>
+        </div>
+        <div class="hero__image-wrap">
+          <img class="hero__image" src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80" alt="Kacamata fashion terbaru" />
+          <div class="hero__floating-badge">
+            <div class="hero__floating-icon">✓</div>
+            <div><div class="hero__floating-title">Garansi 1 Tahun</div><div class="hero__floating-sub">Kualitas terjamin</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATEGORI -->
+  <section class="kategori">
+    <div class="container">
+      <p class="kategori__label">Kategori</p>
+      <div class="kategori__list">
+        <button class="kategori__item active">sunglasses</button>
+        <button class="kategori__item">Optical</button>
+        <button class="kategori__item">Baca</button>
+        <button class="kategori__item">Sport</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUNGLASSES -->
+  <section class="products" id="sunglasses">
+    <div class="container">
+      <h2 class="section-title">Sunglasses</h2>
+      <div class="products__grid">
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1508296695146-257a814070b4?w=800&q=80" data-brand="GlamourStyle" data-name="Fashion Cat Eye" data-score="4.7" data-count="(189)" data-original="Rp 1.200.000" data-price="Rp 999.000" data-desc="Kacamata cat eye yang feminin dan elegan, dengan desain bingkai yang tegas namun tetap anggun, sangat cocok untuk melengkapi gaya fashion yang bold dan penuh percaya diri.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1508296695146-257a814070b4?w=400&q=75" alt="Fashion Cat Eye" /></div>
+          <div class="card__body">
+            <div class="card__brand">GlamourStyle</div>
+            <div class="card__name">Fashion Cat Eye</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.7</span><span class="card__rating-count">(189)</span></div>
+            <div class="card__price-wrap"><span class="card__price-original">Rp 1.200.000</span><span class="card__price">Rp 999.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1473496169904-658ba7574b0d?w=800&q=80" data-brand="VintageVision" data-name="Retro Round" data-score="4.5" data-count="(195)" data-original="Rp 900.000" data-price="Rp 698.000" data-desc="Kacamata bergaya retro dengan lensa bulat ikonik, terinspirasi dari era 70an yang klasik. Cocok untuk tampilan kasual maupun semi-formal.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1473496169904-658ba7574b0d?w=400&q=75" alt="Retro Round" /></div>
+          <div class="card__body">
+            <div class="card__brand">VintageVision</div>
+            <div class="card__name">Retro Round</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.5</span><span class="card__rating-count">(195)</span></div>
+            <div class="card__price-wrap"><span class="card__price-original">Rp 900.000</span><span class="card__price">Rp 698.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80" data-brand="Sunny" data-name="UV Protect Glasses" data-score="4.3" data-count="(250)" data-price="Rp 1.550.000" data-desc="Kacamata dengan perlindungan UV400 maksimal. Desain sporty yang ringan dan nyaman dipakai seharian, ideal untuk aktivitas outdoor.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&q=75" alt="UV Protect Glasses" /></div>
+          <div class="card__body">
+            <div class="card__brand">Sunny</div>
+            <div class="card__name">UV Protect Glasses</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.3</span><span class="card__rating-count">(250)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 1.550.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1577803645773-f96470509666?w=800&q=80" data-brand="AntiSun" data-name="Beach Rays" data-score="4.8" data-count="(211)" data-price="Rp 1.769.000" data-desc="Dirancang khusus untuk aktivitas pantai dan outdoor, dengan lensa polarized yang mengurangi silau dari pantulan air.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1577803645773-f96470509666?w=400&q=75" alt="Beach Rays" /></div>
+          <div class="card__body">
+            <div class="card__brand">AntiSun</div>
+            <div class="card__name">Beach Rays</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.8</span><span class="card__rating-count">(211)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 1.769.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OPTIC -->
+  <section class="products" id="optic">
+    <div class="container">
+      <h2 class="section-title">Optic</h2>
+      <div class="products__grid">
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=800&q=80" data-brand="MajorEyeglass" data-name="Manufacturers Designer Eyeglass" data-score="4.8" data-count="(195)" data-price="Rp 899.000" data-desc="Kacamata optical berkualitas tinggi dari produsen ternama, memberikan kesan profesional. Cocok untuk penggunaan sehari-hari di kantor maupun acara formal.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=400&q=75" alt="Manufacturers Designer Eyeglass" /></div>
+          <div class="card__body">
+            <div class="card__brand">MajorEyeglass</div>
+            <div class="card__name">Manufacturers Designer Eyeglass</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.8</span><span class="card__rating-count">(195)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 899.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=800&q=80" data-brand="ProfessionalEye" data-name="Business Classic" data-score="4.7" data-count="(121)" data-price="Rp 955.000" data-desc="Kacamata dengan desain klasik yang elegan, ideal untuk para profesional dan pebisnis. Bingkai tipis berbahan titanium yang ringan namun kokoh.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=400&q=75" alt="Business Classic" /></div>
+          <div class="card__body">
+            <div class="card__brand">ProfessionalEye</div>
+            <div class="card__name">Business Classic</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.7</span><span class="card__rating-count">(121)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 955.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?w=800&q=80" data-brand="SquareCat" data-name="Clear Leopard" data-score="4.3" data-count="(270)" data-price="Rp 1.500.000" data-desc="Kacamata dengan motif leopard yang berani dan eksentrik. Bingkai acetate premium dengan corak unik yang membuatmu jadi pusat perhatian.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?w=400&q=75" alt="Clear Leopard" /></div>
+          <div class="card__body">
+            <div class="card__brand">SquareCat</div>
+            <div class="card__name">Clear Leopard</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.3</span><span class="card__rating-count">(270)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 1.500.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1603695067661-e7095d540e9f?w=800&q=80" data-brand="Clear Vision" data-name="Modern Optical Frame" data-score="4.1" data-count="(92)" data-original="Rp 950.000" data-price="Rp 700.000" data-desc="Frame optical modern dengan desain minimalis yang bersih. Cocok untuk segala bentuk wajah, dibuat dari material ramah lingkungan yang ringan namun sturdy.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1603695067661-e7095d540e9f?w=400&q=75" alt="Modern Optical Frame" /></div>
+          <div class="card__body">
+            <div class="card__brand">Clear Vision</div>
+            <div class="card__name">Modern Optical Frame</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.1</span><span class="card__rating-count">(92)</span></div>
+            <div class="card__price-wrap"><span class="card__price-original">Rp 950.000</span><span class="card__price">Rp 700.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BACA -->
+  <section class="products" id="baca">
+    <div class="container">
+      <h2 class="section-title">Baca</h2>
+      <div class="products__grid">
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80" data-brand="Book Lover" data-name="Reading Comfort" data-score="4.7" data-count="(745)" data-price="Rp 699.000" data-desc="Kacamata baca ergonomis untuk kenyamanan maksimal. Lensa anti-reflektif mengurangi kelelahan mata, cocok untuk pembaca buku dan pekerja kantoran.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&q=75" alt="Reading Comfort" /></div>
+          <div class="card__body">
+            <div class="card__brand">Book Lover</div>
+            <div class="card__name">Reading Comfort</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.7</span><span class="card__rating-count">(745)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 699.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=800&q=80" data-brand="Happy Kids" data-name="Kids Fun Glasses" data-score="4.6" data-count="(288)" data-price="Rp 399.000" data-desc="Kacamata baca anak yang colorful, dirancang khusus untuk anak-anak. Bingkai fleksibel dan ringan yang aman untuk dipakai aktif bermain.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=400&q=75" alt="Kids Fun Glasses" /></div>
+          <div class="card__body">
+            <div class="card__brand">Happy Kids</div>
+            <div class="card__name">Kids Fun Glasses</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.6</span><span class="card__rating-count">(288)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 399.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1547241469-d0ff8e52c01c?w=800&q=80" data-brand="Clear Screen" data-name="Modern Frame" data-score="4.8" data-count="(1271)" data-price="Rp 1.260.000" data-desc="Kacamata baca dengan frame modern tipis. Lensa blue-light filter membantu melindungi mata dari radiasi layar komputer dan smartphone.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1547241469-d0ff8e52c01c?w=400&q=75" alt="Modern Frame" /></div>
+          <div class="card__body">
+            <div class="card__brand">Clear Screen</div>
+            <div class="card__name">Modern Frame</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.8</span><span class="card__rating-count">(1271)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 1.260.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=800&q=80" data-brand="Book Lover" data-name="Read Cat Glasses" data-score="4.5" data-count="(159k)" data-price="Rp 700.000" data-desc="Kacamata baca dengan sentuhan cat-eye yang feminin namun tetap elegan. Cocok untuk segala suasana dari kasual hingga semi-formal.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=400&q=75" alt="Read Cat Glasses" /></div>
+          <div class="card__body">
+            <div class="card__brand">Book Lover</div>
+            <div class="card__name">Read cat glasses</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.5</span><span class="card__rating-count">(159k)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 700.000</span></div>
+            <div class="card__actions">
+              <button class="card__btn-cart" aria-label="Tambah ke keranjang"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg></button>
+              <button class="card__btn-buy">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPORT -->
+  <section class="products" id="sport">
+    <div class="container">
+      <h2 class="section-title">Sport</h2>
+      <div class="products__grid">
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&q=80" data-brand="Outdoor Pro" data-name="Mountain Explorer" data-score="4.9" data-count="(375)" data-price="Rp 1.899.000" data-desc="Kacamata sport tangguh untuk petualangan di pegunungan. Lensa anti-kabut dan tahan gores, bingkai wrap-around memberikan perlindungan dari angin dan debu.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=400&q=75" alt="Mountain Explorer" /></div>
+          <div class="card__body">
+            <div class="card__brand">Outdoor Pro</div>
+            <div class="card__name">Mountain Explorer</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.9</span><span class="card__rating-count">(375)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 1.899.000</span></div>
+            <div class="card__actions"><button class="card__btn-full"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>Tambah Ke Keranjang</button></div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1621972660773-95b7b9e1fa5b?w=800&q=80" data-brand="WaterResistance" data-name="Swimming Goggles" data-score="4.8" data-count="(956)" data-price="Rp 555.000" data-desc="Kacamata renang profesional dengan segel silikon kedap air. Lensa anti-fog dan UV protection untuk berenang di kolam maupun laut terbuka.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1621972660773-95b7b9e1fa5b?w=400&q=75" alt="Swimming Goggles" /></div>
+          <div class="card__body">
+            <div class="card__brand">WaterResistance</div>
+            <div class="card__name">Swimming Goggles</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.8</span><span class="card__rating-count">(956)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 555.000</span></div>
+            <div class="card__actions"><button class="card__btn-full"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>Tambah Ke Keranjang</button></div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1540553016722-983e48a2cd10?w=800&q=80" data-brand="FallGlasses" data-name="BasketBall" data-score="4.6" data-count="(299)" data-price="Rp 855.000" data-desc="Kacamata khusus olahraga basket dengan frame ergonomis. Lensa impact-resistant melindungi mata dari benturan.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1540553016722-983e48a2cd10?w=400&q=75" alt="BasketBall" /></div>
+          <div class="card__body">
+            <div class="card__brand">FallGlasses</div>
+            <div class="card__name">BasketBall</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.6</span><span class="card__rating-count">(299)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 855.000</span></div>
+            <div class="card__actions"><button class="card__btn-full"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>Tambah Ke Keranjang</button></div>
+          </div>
+        </div>
+
+        <div class="card" data-img="https://images.unsplash.com/photo-1578763363228-6e8428de69b2?w=800&q=80" data-brand="FallGlasses" data-name="FootBall" data-score="4.8" data-count="(355)" data-price="Rp 999.000" data-desc="Kacamata sport untuk sepak bola, lensa wide-view memberikan sudut pandang lebih luas di lapangan.">
+          <div class="card__img-wrap"><img class="card__img" src="https://images.unsplash.com/photo-1578763363228-6e8428de69b2?w=400&q=75" alt="FootBall" /></div>
+          <div class="card__body">
+            <div class="card__brand">FallGlasses</div>
+            <div class="card__name">FootBall</div>
+            <div class="card__rating"><span class="card__stars">★</span><span class="card__rating-score">4.8</span><span class="card__rating-count">(355)</span></div>
+            <div class="card__price-wrap"><span class="card__price">Rp 999.000</span></div>
+            <div class="card__actions"><button class="card__btn-full"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>Tambah Ke Keranjang</button></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <div class="features__grid">
+        <div class="feature"><div class="feature__icon">📦</div><div class="feature__title">Gratis Ongkir</div><div class="feature__desc">Untuk pembelian di atas 500rb</div></div>
+        <div class="feature"><div class="feature__icon">✅</div><div class="feature__title">Garansi 1 Tahun</div><div class="feature__desc">Kualitas produk terjamin</div></div>
+        <div class="feature"><div class="feature__icon">🔄</div><div class="feature__title">14 Hari Retur</div><div class="feature__desc">Pengembalian mudah & cepat</div></div>
+        <div class="feature"><div class="feature__icon">🔒</div><div class="feature__title">Pembayaran Aman</div><div class="feature__desc">Berbagai metode pembayaran</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__logo"><span>👓</span> VisionStore</div><p class="footer__desc">Toko kacamata online terpercaya dengan koleksi lengkap dan berkualitas.</p></div>
+        <div><div class="footer__col-title">Produk</div><ul class="footer__links"><li><a href="#">Sunglasses</a></li><li><a href="#">Optical</a></li><li><a href="#">Baca</a></li><li><a href="#">Sport</a></li></ul></div>
+        <div><div class="footer__col-title">Bantuan</div><ul class="footer__links"><li><a href="#">FAQ</a></li><li><a href="#">Panduan Ukuran</a></li><li><a href="#">Cara Pesan</a></li><li><a href="#">Kontak Kami</a></li></ul></div>
+        <div><div class="footer__col-title">Ikuti Kami</div><ul class="footer__links"><li><a href="#">Instagram</a></li><li><a href="#">X</a></li><li><a href="#">Facebook</a></li><li><a href="#">Youtube</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">© 2026 VisionStore. Semua hak dilindungi.</div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div id="cart-overlay" class="cart-overlay hidden"></div>
+  <div id="cart-sidebar" class="cart-sidebar hidden">
+    <div class="cart-header">
+      <div class="cart-header__title">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:20px;height:20px"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z"/></svg>
+        Keranjang Belanja
+      </div>
+      <button class="cart-header__close" id="cart-close">×</button>
+    </div>
+    <div class="cart-list" id="cart-list"></div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <div class="cart-summary__row"><span>Subtotal</span><span id="cart-subtotal">Rp0</span></div>
+        <div class="cart-summary__row"><span>Ongkir</span><span>Rp2.500</span></div>
+      </div>
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-value" id="cart-total">Rp0</span>
+      </div>
+      <button class="cart-checkout-btn">Check Out</button>
+    </div>
+  </div>
+
+  <!-- MODAL DETAIL PRODUK -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <button class="modal__close" id="modal-close">&#8249;</button>
+      <div class="modal__img-wrap"><img id="modal-img" class="modal__img" src="" alt="" /></div>
+      <div class="modal__body">
+        <div id="modal-brand" class="modal__brand"></div>
+        <div id="modal-name" class="modal__name"></div>
+        <div class="modal__price-row">
+          <div class="modal__price-group">
+            <span id="modal-original" class="modal__price-original"></span>
+            <span id="modal-price" class="modal__price"></span>
+          </div>
+          <div class="modal__rating">
+            <span class="modal__stars">⭐</span>
+            <span id="modal-score" class="modal__rating-score"></span>
+            <span id="modal-count" class="modal__rating-count"></span>
+          </div>
+        </div>
+        <div class="modal__desc-label">Deskripsi:</div>
+        <p id="modal-desc" class="modal__desc"></p>
+        <div class="modal__footer">
+          <div class="modal__qty">
+            <button class="modal__qty-btn" id="qty-minus">-</button>
+            <span class="modal__qty-val" id="qty-value">1</span>
+            <button class="modal__qty-btn" id="qty-plus">+</button>
+          </div>
+          <button class="modal__btn-beli">Beli</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS — urutan penting: shared dulu, baru page-specific -->
+  <script src="../shared/cart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

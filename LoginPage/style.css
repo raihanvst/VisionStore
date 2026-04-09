@@ -1,0 +1,298 @@
+/* ================================================================
+   LoginPage/style.css — CSS untuk Login & Register
+   Dipakai oleh KEDUA halaman:
+     - LoginPage/index.html  → <link href="style.css">
+     - RegisterPage/index.html → <link href="../LoginPage/style.css">
+
+   Tidak menggunakan shared/style.css karena halaman auth
+   tidak memiliki navbar, footer, atau cart sidebar.
+================================================================ */
+
+
+/* ================================================================
+   1. DESIGN TOKENS (lokal, sama nilainya dengan shared)
+================================================================ */
+:root {
+  --color-primary:  #3D72E8;
+  --color-dark:     #111827;
+  --color-gray-600: #4B5563;
+  --color-gray-400: #9CA3AF;
+  --color-gray-200: #E5E7EB;
+  --color-auth-bg:  #DFF0F7;   /* Biru muda background auth — sedikit lebih jenuh dari hero */
+
+  --font-base: 'Plus Jakarta Sans', sans-serif;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+
+/* ================================================================
+   2. RESET & BASE
+================================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-base);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--font-base); }
+
+
+/* ================================================================
+   3. LAYOUT HALAMAN AUTH
+   — Background biru muda full screen, konten di tengah.
+     Flex column agar logo di atas, card di bawahnya, keduanya center.
+================================================================ */
+.auth-page {
+  min-height: 100vh;
+  background: var(--color-auth-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+
+/* ================================================================
+   4. LOGO AREA (di atas card)
+================================================================ */
+.auth-logo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.auth-logo__icon {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.auth-logo__name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 4px;
+}
+
+.auth-logo__sub {
+  font-size: 0.875rem;
+  color: var(--color-gray-600);
+}
+
+
+/* ================================================================
+   5. CARD FORM
+   — Card putih dengan shadow lembut, lebar terbatas.
+================================================================ */
+.auth-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  width: 100%;
+  max-width: 320px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Judul di dalam card (hanya Register yang punya ini) */
+.auth-card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--color-dark);
+}
+
+
+/* ================================================================
+   6. FORM GROUP
+   — Satu kelompok: label + input field.
+================================================================ */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--color-dark);
+}
+
+/* Wrapper input — relative agar ikon bisa di-absolute di kiri */
+.input-wrap {
+  position: relative;
+}
+
+/* Ikon di dalam field (amplop / kunci) */
+.input-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--color-gray-400);
+  pointer-events: none;  /* Ikon tidak bisa diklik, hanya dekorasi */
+}
+
+/* Input field dasar */
+.input-field {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px 0 34px;  /* padding kiri ekstra untuk ikon */
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  font-family: var(--font-base);
+  font-size: 0.85rem;
+  color: var(--color-dark);
+  outline: none;
+  background: white;
+}
+
+/* Varian tanpa ikon (Register fields) — padding kiri normal */
+.input-field--no-icon {
+  padding-left: 12px;
+}
+
+.input-field::placeholder {
+  color: var(--color-gray-400);
+}
+
+/* Focus: border berubah biru */
+.input-field:focus {
+  border-color: var(--color-primary);
+}
+
+/* Footer group: untuk "Lupa Password?" yang rata kanan */
+.form-group__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+
+/* ================================================================
+   7. TOMBOL UTAMA (Masuk / Submit)
+================================================================ */
+.btn-primary {
+  width: 100%;
+  height: 42px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.btn-primary:hover {
+  background: #2B5CC8;
+}
+
+
+/* ================================================================
+   8. DIVIDER "atau"
+   — Garis horizontal dengan teks di tengah.
+     Teknik: flex dengan dua span garis yang flex:1
+================================================================ */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.divider__line {
+  flex: 1;                             /* Mengisi sisa ruang */
+  height: 1px;
+  background: var(--color-gray-200);
+}
+
+.divider__text {
+  font-size: 0.78rem;
+  color: var(--color-gray-400);
+  white-space: nowrap;
+}
+
+
+/* ================================================================
+   9. TOMBOL SOSIAL LOGIN (Google, Facebook)
+================================================================ */
+.social-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-social {
+  width: 100%;
+  height: 42px;
+  background: white;
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-dark);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-social:hover {
+  background: #F9FAFB;
+}
+
+.btn-social__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+
+/* ================================================================
+   10. LINK BIRU & SWITCH HALAMAN
+================================================================ */
+.link-blue {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.link-blue:hover {
+  text-decoration: underline;
+}
+
+/* Teks "Belum punya akun? Daftar sekarang" */
+.auth-switch {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--color-gray-600);
+}
+
+.auth-switch .link-blue {
+  margin-left: 2px;
+}
+
+
+/* ================================================================
+   11. RESPONSIVE
+================================================================ */
+@media (max-width: 400px) {
+  .auth-card {
+    padding: 24px 18px;
+  }
+}

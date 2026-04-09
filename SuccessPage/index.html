@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pembayaran Berhasil – VisionStore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SUCCESS PAGE
+       Layout: background abu, card putih di tengah
+       Isi card: ikon centang hijau | "Success!" | subtitle | tombol Kembali
+  ============================================================ -->
+  <div class="success-page">
+    <div class="success-card">
+
+      <!-- Ikon centang hijau -->
+      <div class="success-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="white">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/>
+        </svg>
+      </div>
+
+      <!-- Teks -->
+      <h1 class="success-title">Success !</h1>
+      <p class="success-subtitle">Pembayaran Berhasil.</p>
+
+    </div>
+
+    <!-- Tombol Kembali — sticky di bawah card, sesuai Figma -->
+    <div class="success-footer">
+      <button class="success-btn" onclick="window.location.href='../HomePage/index.html'">
+        Kembali
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* ================================================================
+   SuccessPage/style.css
+================================================================ */
+
+:root {
+  --font-base: 'Plus Jakarta Sans', sans-serif;
+  --color-dark: #111827;
+  --radius-lg:  16px;
+  --radius-md:  10px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-base);
+  background: #D1D5DB;   /* Abu sesuai Figma */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Wrapper card + footer */
+.success-page {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card putih */
+.success-card {
+  background: white;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  padding: 60px 32px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+
+/* Lingkaran hijau dengan ikon centang */
+.success-icon {
+  width: 100px;
+  height: 100px;
+  background: #22C55E;   /* Hijau sesuai Figma */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.success-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.success-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+}
+
+.success-subtitle {
+  font-size: 0.9rem;
+  color: #6B7280;
+}
+
+/* Footer dengan tombol Kembali */
+.success-footer {
+  background: white;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding: 16px 20px 20px;
+  border-top: 1px solid #F3F4F6;
+}
+
+.success-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-dark);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-base);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.success-btn:hover { background: #374151; }

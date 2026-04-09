@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Toko – VisionStore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="../HomePage/index.html" class="navbar__logo">
+          <span class="navbar__logo-icon">👓</span> VisionStore
+        </a>
+        <ul class="navbar__nav">
+          <li><a href="../HomePage/index.html">Beranda</a></li>
+          <li><a href="index.html" class="active">Profil Toko</a></li>
+        </ul>
+        <div class="navbar__icons">
+          <button class="navbar__icon-btn" aria-label="Cari">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.197 5.197a7.5 7.5 0 0 0 10.606 10.606Z"/></svg>
+          </button>
+          <a href="../LoginPage/index.html" class="navbar__icon-btn" aria-label="Profil">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/></svg>
+          </a>
+          <button class="navbar__icon-btn" id="nav-cart-btn" aria-label="Keranjang">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/></svg>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <div class="profile-hero">
+    <img class="profile-hero__img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1400&q=80" alt="VisionStore banner" />
+  </div>
+
+  <!-- PROFILE CARD -->
+  <div class="container">
+    <div class="profile-card">
+      <div class="profile-card__logo"><span style="font-size:2rem;">👓</span></div>
+      <div class="profile-card__info">
+        <div class="profile-card__name-row">
+          <h1 class="profile-card__name">VisionStore Official</h1>
+          <span class="profile-card__verified">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px"><path fill-rule="evenodd" d="M16.403 12.652a3 3 0 0 0 0-5.304 3 3 0 0 0-3.75-3.751 3 3 0 0 0-5.305 0 3 3 0 0 0-3.751 3.75 3 3 0 0 0 0 5.305 3 3 0 0 0 3.75 3.751 3 3 0 0 0 5.305 0 3 3 0 0 0 3.751-3.75Zm-2.546-4.46a.75.75 0 0 0-1.214-.883l-3.483 4.79-1.88-1.88a.75.75 0 1 0-1.06 1.061l2.5 2.5a.75.75 0 0 0 1.137-.089l4-5.5Z" clip-rule="evenodd"/></svg>
+            Verified
+          </span>
+        </div>
+        <div class="profile-card__tags">
+          <span class="profile-tag">Official Store</span>
+          <span class="profile-tag">Top Seller</span>
+          <span class="profile-tag">Fast Response</span>
+          <span class="profile-tag">Trusted</span>
+        </div>
+        <div class="profile-card__meta">
+          <span class="profile-meta__item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px;color:#9CA3AF"><path fill-rule="evenodd" d="m9.69 18.933.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 0 0 .281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 15.134 17 12.703 17 9A7 7 0 1 0 3 9c0 3.702 1.698 6.134 3.354 7.585.83.799 1.654 1.38 2.274 1.765.311.193.571.337.757.433a5.741 5.741 0 0 0 .281.14l.018.008.006.003ZM10 11.25a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z" clip-rule="evenodd"/></svg>
+            Kota Bandung, Jawa Barat
+          </span>
+          <span class="profile-meta__item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px;color:#9CA3AF"><path fill-rule="evenodd" d="M5.75 2a.75.75 0 0 1 .75.75V4h7V2.75a.75.75 0 0 1 1.5 0V4h.25A2.75 2.75 0 0 1 18 6.75v8.5A2.75 2.75 0 0 1 15.25 18H4.75A2.75 2.75 0 0 1 2 15.25v-8.5A2.75 2.75 0 0 1 4.75 4H5V2.75A.75.75 0 0 1 5.75 2Zm-1 5.5c-.69 0-1.25.56-1.25 1.25v6.5c0 .69.56 1.25 1.25 1.25h10.5c.69 0 1.25-.56 1.25-1.25v-6.5c0-.69-.56-1.25-1.25-1.25H4.75Z" clip-rule="evenodd"/></svg>
+            Bergabung 6 tahun lalu
+          </span>
+        </div>
+      </div>
+      <div class="profile-card__actions">
+        <button class="profile-btn profile-btn--dark">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:16px;height:16px"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+          Follow
+        </button>
+        <button class="profile-btn profile-btn--outline">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:16px;height:16px"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 0 1 1.037-.443 48.282 48.282 0 0 0 5.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"/></svg>
+          Chat
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS BAR -->
+  <div class="container">
+    <div class="stats-bar">
+      <div class="stat-box"><div class="stat-box__value stat-box__value--yellow">⭐ 4.8</div><div class="stat-box__label">Rating</div></div>
+      <div class="stat-box"><div class="stat-box__value stat-box__value--blue">3,102</div><div class="stat-box__label">Ulasan</div></div>
+      <div class="stat-box"><div class="stat-box__value stat-box__value--green">198</div><div class="stat-box__label">Produk</div></div>
+      <div class="stat-box"><div class="stat-box__value stat-box__value--blue">13,221</div><div class="stat-box__label">Terjual</div></div>
+      <div class="stat-box"><div class="stat-box__value stat-box__value--orange">98%</div><div class="stat-box__label">Respon</div></div>
+      <div class="stat-box"><div class="stat-box__value stat-box__value--green">13.1K</div><div class="stat-box__label">Pengikut</div></div>
+    </div>
+  </div>
+
+  <!-- KONTEN BAWAH -->
+  <div class="container">
+    <div class="profile-content">
+      <div class="info-box">
+        <div class="info-box__title">Deskripsi Toko</div>
+        <p class="info-box__text">Toko kacamata premium dengan koleksi terlengkap dan kualitas terbaik. Melayani pelanggan sejak 2021 dengan komitmen memberikan produk original dan layanan terbaik. Kami menyediakan berbagai jenis kacamata dari brand ternama dengan harga terjangkau.</p>
+      </div>
+      <div class="info-box">
+        <div class="info-box__title">Kategori Produk</div>
+        <div class="info-box__tags">
+          <span class="info-tag">Sunglasses</span>
+          <span class="info-tag">Optical</span>
+          <span class="info-tag">Reading Glasses</span>
+          <span class="info-tag">Sport Eyewear</span>
+        </div>
+      </div>
+      <div class="info-box">
+        <div class="info-box__title">Keunggulan Toko</div>
+        <div class="keunggulan-item">
+          <div class="keunggulan-item__icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:20px;height:20px"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg></div>
+          <div><div class="keunggulan-item__title">100% Original</div><div class="keunggulan-item__desc">Semua produk dijamin keasliannya</div></div>
+        </div>
+        <div class="keunggulan-item">
+          <div class="keunggulan-item__icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:20px;height:20px"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg></div>
+          <div><div class="keunggulan-item__title">Garansi Produk</div><div class="keunggulan-item__desc">Garansi 1 tahun untuk semua produk</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" style="margin-top:48px">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__logo"><span>👓</span> VisionStore</div><p class="footer__desc">Toko kacamata online terpercaya dengan koleksi lengkap dan berkualitas.</p></div>
+        <div><div class="footer__col-title">Produk</div><ul class="footer__links"><li><a href="#">Sunglasses</a></li><li><a href="#">Optical</a></li><li><a href="#">Baca</a></li><li><a href="#">Sport</a></li></ul></div>
+        <div><div class="footer__col-title">Bantuan</div><ul class="footer__links"><li><a href="#">FAQ</a></li><li><a href="#">Panduan Ukuran</a></li><li><a href="#">Cara Pesan</a></li><li><a href="#">Kontak Kami</a></li></ul></div>
+        <div><div class="footer__col-title">Ikuti Kami</div><ul class="footer__links"><li><a href="#">Instagram</a></li><li><a href="#">X</a></li><li><a href="#">Facebook</a></li><li><a href="#">Youtube</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">© 2026 VisionStore. Semua hak dilindungi.</div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div id="cart-overlay" class="cart-overlay hidden"></div>
+  <div id="cart-sidebar" class="cart-sidebar hidden">
+    <div class="cart-header">
+      <div class="cart-header__title">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:20px;height:20px"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z"/></svg>
+        Keranjang Belanja
+      </div>
+      <button class="cart-header__close" id="cart-close">×</button>
+    </div>
+    <div class="cart-list" id="cart-list"></div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <div class="cart-summary__row"><span>Subtotal</span><span id="cart-subtotal">Rp0</span></div>
+        <div class="cart-summary__row"><span>Ongkir</span><span>Rp2.500</span></div>
+      </div>
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-value" id="cart-total">Rp0</span>
+      </div>
+      <button class="cart-checkout-btn">Check Out</button>
+    </div>
+  </div>
+
+  <!-- SCRIPT: hanya perlu cart.js, tidak ada modal di halaman ini -->
+  <script src="../shared/cart.js"></script>
+
+</body>
+</html>

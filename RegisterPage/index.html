@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar – VisionStore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../LoginPage/style.css" />
+  <!-- Register pakai CSS yang sama dengan Login, tidak perlu file baru -->
+</head>
+<body>
+
+  <!-- ============================================================
+       HALAMAN REGISTER
+       Layout identik dengan Login, hanya isi card yang berbeda
+  ============================================================ -->
+  <div class="auth-page">
+
+    <!-- Logo & subtitle -->
+    <div class="auth-logo">
+      <span class="auth-logo__icon">👓</span>
+      <h1 class="auth-logo__name">VisionStore</h1>
+      <p class="auth-logo__sub">Masuk ke akun anda</p>
+    </div>
+
+    <!-- Card form Register -->
+    <div class="auth-card">
+
+      <h2 class="auth-card__title">Register</h2>
+
+      <!-- Field: Username -->
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <div class="input-wrap">
+          <input class="input-field input-field--no-icon" type="text" placeholder="Nama" />
+        </div>
+      </div>
+
+      <!-- Field: Email -->
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <div class="input-wrap">
+          <input class="input-field input-field--no-icon" type="email" placeholder="Email" />
+        </div>
+      </div>
+
+      <!-- Field: Password -->
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <div class="input-wrap">
+          <input class="input-field input-field--no-icon" type="password" placeholder="Password" />
+        </div>
+      </div>
+
+      <!-- Field: Ulang Password -->
+      <div class="form-group">
+        <label class="form-label">Ulang Password</label>
+        <div class="input-wrap">
+          <input class="input-field input-field--no-icon" type="password" placeholder="Confirm Password" />
+        </div>
+      </div>
+
+      <!-- Tombol Masuk (submit register) -->
+      <button class="btn-primary" onclick="window.location.href='../HomePage/index.html'">
+        Masuk
+      </button>
+
+      <!-- Link kembali ke Login -->
+      <p class="auth-switch">
+        Sudah punya akun?
+        <a href="../LoginPage/index.html" class="link-blue">Masuk sekarang</a>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>

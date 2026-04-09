@@ -1,0 +1,237 @@
+/* ================================================================
+   PaymentPage/style.css — CSS Khusus Halaman Pembayaran
+================================================================ */
+
+
+/* ================================================================
+   LAYOUT UTAMA
+   — Halaman berwarna abu muda sebagai background,
+     card putih di tengah dengan lebar terbatas.
+================================================================ */
+.payment-page {
+  min-height: calc(100vh - 64px); /* full tinggi dikurangi navbar */
+  background: var(--color-gray-100);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px 120px; /* padding bawah ekstra untuk footer sticky */
+}
+
+/* Card putih tempat semua konten payment */
+.payment-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 480px;    /* Lebar sesuai desain Figma */
+  padding: 28px 28px 24px;
+  position: relative;  /* Untuk tombol back yang absolute */
+}
+
+
+/* ================================================================
+   TOMBOL BACK
+================================================================ */
+.payment-back {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-dark);
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.payment-back svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+/* ================================================================
+   SECTION (Ringkasan & Metode)
+   — Setiap section punya judul bold + konten di bawahnya.
+================================================================ */
+.payment-section {
+  margin-bottom: 28px;
+}
+
+.payment-section__title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--color-dark);
+}
+
+
+/* ================================================================
+   TABEL RINGKASAN PEMESANAN
+   — Baris-baris label + nilai sejajar kanan.
+================================================================ */
+.summary-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+}
+
+/* Baris Total — lebih tebal */
+.summary-row--total {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--color-gray-200);
+  margin: 4px 0;
+}
+
+
+/* ================================================================
+   METODE PEMBAYARAN
+   — Tiap opsi: background biru muda, rounded, flex row.
+     Saat dipilih: border biru + background biru lebih terang.
+================================================================ */
+.method-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Satu baris metode pembayaran */
+.method-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: #EEF4FC;           /* Biru muda default */
+  border: 2px solid transparent;  /* Border transparan default */
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+/* State TERPILIH — border biru + background sedikit lebih gelap */
+.method-item--selected {
+  border-color: var(--color-primary);
+  background: #DDE9FB;
+}
+
+/* Kotak ikon di kiri */
+.method-item__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.method-item__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Warna ikon per metode */
+.method-item__icon--gopay {
+  background: #00AED6;   /* Biru GoPay */
+  color: white;
+}
+
+.method-item__icon--bca {
+  background: #005BAA;   /* Biru BCA */
+  color: white;
+}
+
+/* Label nama metode */
+.method-item__label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+
+/* ================================================================
+   FOOTER STICKY
+   — Selalu terlihat di bawah layar, tidak ikut scroll konten.
+     Berisi: Total (kiri) + Tombol Buat Pesanan (kanan / full width)
+================================================================ */
+.payment-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid var(--color-gray-200);
+  z-index: 50;
+}
+
+.payment-footer__inner {
+  max-width: 480px;   /* Sejajar dengan lebar card */
+  margin: 0 auto;
+  padding: 16px 28px 20px;
+}
+
+.payment-footer__total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.payment-footer__label {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.payment-footer__value {
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+/* Tombol Buat Pesanan */
+.payment-footer__btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-dark);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-base);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.payment-footer__btn:hover {
+  background: #374151;
+}
+
+/* Disabled state — sebelum metode dipilih */
+.payment-footer__btn:disabled {
+  background: var(--color-gray-400);
+  cursor: not-allowed;
+}
+
+
+/* ================================================================
+   RESPONSIVE
+================================================================ */
+@media (max-width: 540px) {
+  .payment-card {
+    padding: 20px 16px;
+  }
+
+  .payment-footer__inner {
+    padding: 14px 16px 16px;
+  }
+}

@@ -82,7 +82,7 @@ qtyPlus.addEventListener('click', function() {
 document.querySelector('.modal__btn-beli').addEventListener('click', function() {
   const hargaText  = document.getElementById('modal-price').textContent;
   const totalAngka = parseInt(hargaText.replace(/[^\d]/g, '')) || 0;
-  window.location.href = '../PaymentPage/index.html?total=' + totalAngka;
+  window.location.href = '../ValidasiPage/index.html?total=' + totalAngka;
 });
 
 // ── Event delegation: semua klik di halaman ───────────────────

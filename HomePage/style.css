@@ -14,18 +14,21 @@
 ================================================================ */
 .hero {
   background: var(--color-hero-bg);
-  padding: 60px 0 0;
+  padding: 0;
   overflow: hidden;
 }
 
 .hero__inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  align-items: flex-end;
+  align-items: center;   /* center agar konten kiri sejajar tengah gambar */
   gap: 40px;
+  min-height: 520px;     /* tinggi minimum section hero */
 }
 
-.hero__content { padding-bottom: 60px; }
+.hero__content {
+  padding: 80px 0 80px;  /* jarak atas bawah konten kiri */
+}
 
 .hero__badge {
   display: inline-flex;
@@ -72,14 +75,20 @@
 
 .hero__image-wrap {
   position: relative;
-  align-self: flex-end;
+  align-self: stretch;
+  max-height: 480px;
+  padding-top: 50px;     /* jarak gambar dari atap section */
 }
 
 .hero__image {
   width: 100%;
-  max-height: 320px;
+  height: 100%;
+  max-height: 456px;     /* 480 - 24 padding atas */
   object-fit: cover;
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  object-position: center;
+  border-radius: var(--radius-lg);   /* rounded semua sudut */
+  display: block;
+  overflow: hidden;
 }
 
 .hero__floating-badge {

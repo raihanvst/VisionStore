@@ -158,3 +158,22 @@ cartList.addEventListener('click', function(e) {
 
 // Render awal (kosong)
 renderCart();
+
+// ── Event: tombol Check Out ───────────────────────────────────
+// Ambil subtotal dari cartItems, kirim ke PaymentPage lewat URL param.
+// Kalau keranjang kosong, tidak melakukan apa-apa.
+document.querySelector('.cart-checkout-btn').addEventListener('click', function() {
+  if (cartItems.length === 0) return;
+
+  const subtotal = cartItems.reduce(function(sum, i) {
+    return sum + i.price * i.qty;
+  }, 0);
+
+  // Cari root folder (satu level di atas folder halaman aktif)
+  // window.location.pathname contoh: /visionstore/HomePage/index.html
+  // Kita ambil bagian sampai nama folder terakhir, lalu ganti ke PaymentPage
+  const pathParts = window.location.pathname.split('/');
+  pathParts[pathParts.length - 2] = 'ValidasiPage';
+  pathParts[pathParts.length - 1] = 'index.html';
+  window.location.href = pathParts.join('/') + '?total=' + subtotal;
+});

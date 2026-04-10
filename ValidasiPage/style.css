@@ -1,0 +1,143 @@
+/* ================================================================
+   ValidasiPage/style.css
+================================================================ */
+
+.validasi-page {
+  min-height: calc(100vh - 64px);
+  background: var(--color-gray-100);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px 120px;
+}
+
+.validasi-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 480px;
+  padding: 28px 28px 24px;
+}
+
+/* Tombol back */
+.payment-back {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-dark);
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.payment-back svg { width: 22px; height: 22px; }
+
+.validasi-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--color-dark);
+}
+
+/* Form 2 kolom */
+.address-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.address-input {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  background: #EEF4FC;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  font-family: var(--font-base);
+  font-size: 0.82rem;
+  color: var(--color-dark);
+  outline: none;
+}
+
+.address-input::placeholder { color: var(--color-gray-400); }
+
+.address-input:focus {
+  border-color: var(--color-primary);
+  background: #DDE9FB;
+}
+
+.address-input--full { grid-column: 1 / -1; }
+
+/* Ringkasan harga */
+.summary-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+}
+
+.summary-row--total {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--color-gray-200);
+  margin: 4px 0;
+}
+
+/* Footer sticky */
+.validasi-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid var(--color-gray-200);
+  z-index: 50;
+}
+
+.validasi-footer__inner {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px 28px 20px;
+}
+
+.validasi-footer__total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.validasi-footer__label { font-size: 0.95rem; font-weight: 700; }
+.validasi-footer__value { font-size: 1rem; font-weight: 800; }
+
+.validasi-footer__btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-dark);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-base);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.validasi-footer__btn:hover { background: #374151; }
+
+.validasi-footer__btn:disabled {
+  background: var(--color-gray-400);
+  cursor: not-allowed;
+}
